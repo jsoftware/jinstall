@@ -5,8 +5,7 @@ try.
   assert. (<addons) e. ;:'all none'
   assert. (<shorts) e. ;:'true false'
   if. addons -: 'all' do.
-    echo 'Installing Addons...'
-    install 'all'
+    install 'system winall'
   end.
   if. shorts -: 'true' do.
     echo 'Installing shortcuts...'
