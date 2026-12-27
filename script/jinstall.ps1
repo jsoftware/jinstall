@@ -91,10 +91,10 @@ function New-JShortcuts([string]$target, [string]$dir, [bool]$system) {
   $icons = Join-Path $bin 'icons'
   $jhsConfig = Join-Path $target 'addons\ide\jhs\config\jhs.cfg'
   $items = @(
-    @{ Name = 'jqt'; Exe = 'jqt.exe'; Args = ''; Icon = 'jgreen.ico' },
-    @{ Name = 'jconsole'; Exe = 'jconsole.exe'; Args = ''; Icon = 'jgray.ico' },
-    @{ Name = 'jhs'; Exe = 'jconsole.exe'; Args = '~addons/ide/jhs/config/jhs.cfg'; Icon = 'jblue.ico'; Need = $jhsConfig },
-    @{ Name = 'jbreak'; Exe = 'jbreak.bat'; Args = ''; Icon = 'jyellow.ico' }
+    @{ Name = 'JQt'; Exe = 'jqt.exe'; Args = ''; Icon = 'jgreen.ico' },
+    @{ Name = 'JConsole'; Exe = 'jconsole.exe'; Args = ''; Icon = 'jgray.ico' },
+    @{ Name = 'JHS'; Exe = 'jconsole.exe'; Args = '~addons/ide/jhs/config/jhs.cfg'; Icon = 'jblue.ico'; Need = $jhsConfig },
+    @{ Name = 'JBreak'; Exe = 'jbreak.bat'; Args = ''; Icon = 'jyellow.ico' }
   )
   $shell = New-Object -ComObject WScript.Shell
   $count = 0
