@@ -21,11 +21,11 @@ function New-JShortcut($Folder, $Name, $Target, $Arguments, $Icon) {
 foreach ($folder in @($env:JINSTALL_DESKTOP, $env:JINSTALL_MENU)) {
   if ([string]::IsNullOrWhiteSpace($folder)) { throw 'Missing shortcut folder' }
   New-Item -ItemType Directory -Path $folder -Force | Out-Null
-  New-JShortcut $folder 'JConsole' (Join-Path $bin 'jconsole.exe') '' 'jgray.ico'
-  New-JShortcut $folder 'JHS' (Join-Path $bin 'jconsole.exe') '~addons/ide/jhs/config/jhs.cfg' 'jblue.ico'
-  New-JShortcut $folder 'JBreak' (Join-Path $bin 'jbreak.bat') '' 'jyellow.ico'
+  New-JShortcut $folder 'JConsole ' (Join-Path $bin 'jconsole.exe') '' 'jgray.ico'
+  New-JShortcut $folder 'JHS ' (Join-Path $bin 'jconsole.exe') '~addons/ide/jhs/config/jhs.cfg' 'jblue.ico'
+  New-JShortcut $folder 'JBreak ' (Join-Path $bin 'jbreak.bat') '' 'jyellow.ico'
   if ($qt -ne 'none') {
-    New-JShortcut $folder 'J' (Join-Path $bin 'jqt.exe') '' 'jgreen.ico'
+    New-JShortcut $folder 'JQt ' (Join-Path $bin 'jqt.exe') '' 'jgreen.ico'
   }
 }
 Write-Output 'JINSTALL_SHORTCUTS_OK'
